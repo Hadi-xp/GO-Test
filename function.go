@@ -1,12 +1,12 @@
-package main
+// package main
 
-import "fmt"
+// import "fmt"
 
-func main() {
+// func main() {
 	
-	fmt.Println(test())
-}
+// 	fmt.Println(test())
+// }
 
-func test() int {
-	return 10
-}
+// func test() int {
+// 	return 10
+// }
