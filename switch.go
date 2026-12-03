@@ -1,15 +1,15 @@
-package main
+// package main
 
-import "fmt"
+// import "fmt"
 
-func main() {
-	// switch
-	const number int = 100
-	switch number {
-	case 10:
-		fmt.Println(false)
+// func main() {
+// 	// switch
+// 	const number int = 100
+// 	switch number {
+// 	case 10:
+// 		fmt.Println(false)
 
-	case 100:
-		fmt.Println(true)
-	}
-}
+// 	case 100:
+// 		fmt.Println(true)
+// 	}
+// }
