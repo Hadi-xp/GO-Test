@@ -1,8 +1,8 @@
-package main
+// package main
 
-import "fmt"
+// import "fmt"
 
-func main() {
-	defer fmt.Println("hadi")
-	fmt.Println("bahadori")
-}
+// func main() {
+// 	defer fmt.Println("hadi")
+// 	fmt.Println("bahadori")
+// }
